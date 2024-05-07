@@ -1,5 +1,8 @@
 ## GameManager
 
+### 게임매니저의 기능
+- 게임매니저의 기능설명칸입니다
+
 <details>
 <summary>GameManager</summary>
 
@@ -279,6 +282,9 @@ namespace TeamProject2
 
 ## ItemManager
 
+### 아이템매니저의 기능
+- 아이템매니저의 기능설명칸입니다
+
 <details>
 <summary>ItemManager</summary>
 
@@ -359,7 +365,11 @@ namespace TeamProject2
 </details>
 
 
+
 ## QuestManager
+
+### 퀘스트매니저의 기능
+- 퀘스트매니저의 기능설명칸입니다
 
 <details>
 <summary>QuestManager</summary>
@@ -509,6 +519,9 @@ namespace TeamProject2
 
 
 ## SkillManager
+
+### 스킬매니저의 기능
+- 스킬매니저의 기능설명칸입니다
 
 <details>
 <summary>SkillManager</summary>
