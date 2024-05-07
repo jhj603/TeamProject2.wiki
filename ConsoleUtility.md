@@ -1,4 +1,4 @@
-# 📍 ConsoleUtility
+# ConsoleUtility
 ### - 콘솔유틸리티의 기능
 - 기능설명칸입니다
 
