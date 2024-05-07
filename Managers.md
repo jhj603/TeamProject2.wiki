@@ -1,0 +1,7 @@
+### GameManager
+
+### ItemManager
+
+### QuestManager
+
+### SkillManager
